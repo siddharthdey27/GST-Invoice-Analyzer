@@ -1,0 +1,106 @@
+{
+  "data": {
+    "rtnprd": "042025",
+    "itcsumm": {
+      "itcavl": {
+        "revsup": {
+          "sgst": 155.88,
+          "b2b": {
+            "sgst": 155.88,
+            "txval": 6235,
+            "cgst": 155.88,
+            "cess": 0,
+            "igst": 0
+          },
+          "txval": 6235,
+          "cgst": 155.88,
+          "cess": 0,
+          "igst": 0
+        },
+        "nonrevsup": {
+          "sgst": 1141197.74,
+          "b2b": {
+            "sgst": 1141197.74,
+            "txval": 12713495.12,
+            "cgst": 1141197.74,
+            "cess": 0,
+            "igst": 0
+          },
+          "cgst": 1141197.74,
+          "cess": 0,
+          "igst": 0
+        }
+      },
+      "itcunavl": {
+        "nonrevsup": {
+          "sgst": 230.36,
+          "b2b": {
+            "sgst": 230.36,
+            "txval": 3839.33,
+            "cgst": 230.36,
+            "cess": 0,
+            "igst": 0
+          },
+          "cgst": 230.36,
+          "cess": 0,
+          "igst": 0
+        }
+      }
+    },
+    "docdata": {
+      "b2b": [
+        {
+          "inv": [
+            {
+              "val": 114743,
+              "sgst": 8751.6,
+              "rev": "N",
+              "itcavl": "Y",
+              "irn": "4586285af0925dbf7d56f8a709fba0c35d912ba3977f95534e8e9cc6d67b3548",
+              "txval": 97240,
+              "typ": "R",
+              "cgst": 8751.6,
+              "irngendate": "01-04-2025",
+              "inum": "LCIL/25-26/00002",
+              "rsn": "",
+              "cess": 0,
+              "igst": 0,
+              "dt": "01-04-2025",
+              "imsStatus": "N",
+              "pos": "27",
+              "srctyp": "E-Invoice"
+            }
+          ],
+          "trdnm": "LAKELAND CHEMICALS (INDIA) LIMITED",
+          "supfildt": "09-05-2025",
+          "supprd": "042025",
+          "ctin": "27AABCL0123F1Z4"
+        },
+        {
+          "inv": [
+            {
+              "val": 37323,
+              "sgst": 2808.04,
+              "rev": "N",
+              "itcavl": "Y",
+              "txval": 31706,
+              "typ": "R",
+              "cgst": 2808.04,
+              "inum": "HIRA/25-26/032",
+              "rsn": "",
+              "cess": 0,
+              "igst": 0,
+              "dt": "05-04-2025",
+              "imsStatus": "N",
+              "pos": "27"
+            }
+          ],
+          "trdnm": "HIRA HARDWARE AND PAINT STORES",
+          "supfildt": "10-05-2025",
+          "supprd": "042025",
+          "ctin": "27AAAFH8896H1ZV"
+        }
+      ]
+    }
+  }
+}

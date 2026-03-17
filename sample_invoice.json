@@ -1,0 +1,34 @@
+{
+  "InvoiceNumber": "GST/2024/001",
+  "InvoiceDate": "2024-03-17",
+  "SupplierName": "Tech Solutions Pvt Ltd",
+  "SupplierGSTIN": "22AAAAA0000A1Z5",
+  "BuyerName": "Global Enterprises Ltd",
+  "BuyerGSTIN": "33BBBBB0000B1Z6",
+  "Items": [
+    {
+      "ItemName": "Laptop Computer",
+      "Quantity": 2,
+      "Rate": 50000.00,
+      "CGSTRate": 9,
+      "SGSTRate": 9,
+      "IGSTRate": 0
+    },
+    {
+      "ItemName": "Wireless Mouse",
+      "Quantity": 5,
+      "Rate": 1500.00,
+      "CGSTRate": 9,
+      "SGSTRate": 9,
+      "IGSTRate": 0
+    },
+    {
+      "ItemName": "External Hard Drive",
+      "Quantity": 1,
+      "Rate": 8000.00,
+      "CGSTRate": 9,
+      "SGSTRate": 9,
+      "IGSTRate": 0
+    }
+  ]
+}
